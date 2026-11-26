@@ -2,8 +2,8 @@
 	"format": 1,
 	"rom": "pokecrystal.gbc",
 	"size": 2097152,
-	"sha1": "a073022897a2f1ae39e1da4a5d0acada7505db84",
-	"sha1Outside": "44d76abd32d1bbfe98671f1d4ba193a36532a5da",
+	"sha1": "e69c912afffe8f2b8100270ebb9830bf5c58af2a",
+	"sha1Outside": "6206e54c0d6be48792e2ac41f1fe748591d19872",
 	"slots": [
 		{
 			"id": "NEW_MON_1",

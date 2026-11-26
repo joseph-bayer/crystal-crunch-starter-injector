@@ -4,9 +4,12 @@ Start Pokémon Crystal Crunch with the partner you want: any of the game's Poké
 plain, shiny or alternate shiny, or a Pokémon of your own, either a whole new line or a new member
 of an existing one (Piloswine → Mamoswine).
 
+**Use it here: <https://joseph-bayer.github.io/crystal-crunch-starter-injector/>**
+
 It's a web page that works on your own patched ROM, in your browser: nothing is uploaded. Load
 the ROM, choose or make your starter, fix anything the page points out, and download the injected
-ROM. Start a new game to meet your partner.
+ROM. Start a new game to meet your partner. Get the patch from
+[Crystal Crunch's releases](https://github.com/joseph-bayer/crystal-crunch/releases/latest).
 
 The page is published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`:
 it typechecks, tests and builds, then publishes `web/dist/`. The repository's Pages source must be

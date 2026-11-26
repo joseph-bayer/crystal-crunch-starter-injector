@@ -1,7 +1,7 @@
 {
 	"format": 1,
 	"release": "2.0",
-	"commit": "85726a806bbf20266c51066ec6c3fc9add3be733",
+	"commit": "bc3b06fd23d7652aee9f32b42e70615b60131f9f",
 	"limits": {
 		"speciesNameLength": 10,
 		"nicknameLength": 10,
