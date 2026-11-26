@@ -11,7 +11,7 @@ import { checkRom, GLOBAL_CHECKSUM, inject, InjectError, STILL_ANIM, STILL_IDLE 
 import { row, type InjectionMap } from "../src/core/map.ts";
 import { fixture, game, ROOT, setJson } from "./helpers.ts";
 
-const CRUNCH = process.env.CRUNCH_DIR ?? resolve(import.meta.dirname, "../../crystal_for_friends/cse-starter-injector");
+const CRUNCH = process.env.CRUNCH_DIR ?? resolve(import.meta.dirname, "../../crystal_for_friends/CrystalShireEngine-core");
 const ROM = join(CRUNCH, "pokecrystal_test.gbc");
 const MAP = join(CRUNCH, "tests/.cache/injector/inject.json");
 const ready = existsSync(ROM) && existsSync(MAP);

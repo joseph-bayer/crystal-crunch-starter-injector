@@ -1,7 +1,7 @@
 // The art conversions against the build's own output for the game's art: every Pokémon's palette,
 // front frames, tilemap, bitmasks and frames, back, icon and footprint. Needs a built crystal-crunch
-// checkout (CRUNCH_DIR, by default the starter-injector worktree beside this repository); skipped
-// without one.
+// checkout (CRUNCH_DIR, by default crystal_for_friends/CrystalShireEngine-core beside this
+// repository); skipped without one.
 
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -11,7 +11,7 @@ import { backTiles, footprintTiles, front, iconTiles, packColor, picPalette } fr
 import { compressLiteral, decompress, literalSize } from "../src/core/lz.ts";
 import { decodePng } from "../src/core/png.ts";
 
-const CRUNCH = process.env.CRUNCH_DIR ?? resolve(import.meta.dirname, "../../crystal_for_friends/cse-starter-injector");
+const CRUNCH = process.env.CRUNCH_DIR ?? resolve(import.meta.dirname, "../../crystal_for_friends/CrystalShireEngine-core");
 const built = existsSync(join(CRUNCH, "gfx/pokemon/bulbasaur/front.animated.2bpp"));
 const skip = built ? false : `no built crystal-crunch at ${CRUNCH}`;
 

@@ -6,8 +6,11 @@ of an existing one (Piloswine → Mamoswine).
 
 It's a web page that works on your own patched ROM, in your browser: nothing is uploaded. Load
 the ROM, choose or make your starter, fix anything the page points out, and download the injected
-ROM. Start a new game to meet your partner. The page isn't on GitHub Pages yet; `npm run build`
-makes it, in `web/dist/`.
+ROM. Start a new game to meet your partner.
+
+The page is published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`:
+it typechecks, tests and builds, then publishes `web/dist/`. The repository's Pages source must be
+set to "GitHub Actions" (Settings > Pages) once.
 
 Injecting needs a freshly patched ROM of a release this tool knows (it checks the SHA1). A ROM
 that already has a starter injected is refused: patch a fresh copy instead.
@@ -92,7 +95,7 @@ npm test                                   # the tests (the injection ones need 
 npm run typecheck
 npm run dev                                # the page, served from the source while you work on it
 npm run build                              # the page, built into web/dist/ with the release data
-npm start                                  # serves web/dist/ (the Crystal Tool Suite's development copy)
+npm start                                  # serves the built page (web/dist/) locally, as GitHub Pages will
 node src/cli/main.ts validate <pack folder or .zip> [--release 2.0]
 node src/cli/main.ts preview  <pack folder or .zip> [-o sheet.html]
 node src/cli/main.ts zip      <pack folder> [-o pack.zip]
