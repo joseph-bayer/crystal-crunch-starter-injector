@@ -1,0 +1,7 @@
+node_modules/
+dist/
+out/
+plans/
+*.gbc
+*.zip
+!test/packs/*.zip

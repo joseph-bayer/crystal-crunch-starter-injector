@@ -1,0 +1,98 @@
+{
+	"name": "AZURILL",
+	"base": {
+		"hp": 50,
+		"attack": 20,
+		"defense": 40,
+		"speed": 20,
+		"sp_attack": 20,
+		"sp_defense": 40
+	},
+	"types": [
+		"NORMAL"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_FAST",
+	"egg_groups": [
+		"EGG_NONE",
+		"EGG_NONE"
+	],
+	"tmhm": [
+		"CURSE",
+		"TOXIC",
+		"HIDDEN_POWER",
+		"SNORE",
+		"PROTECT",
+		"ENDURE",
+		"FRUSTRATION",
+		"RETURN",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"REST",
+		"ATTRACT"
+	],
+	"learnset": [
+		[
+			1,
+			"SPLASH"
+		],
+		[
+			1,
+			"TACKLE"
+		],
+		[
+			6,
+			"TAIL_WHIP"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [
+		{
+			"method": "EVOLVE_LEVEL",
+			"level": 10,
+			"into": "MARILL"
+		}
+	],
+	"dex": {
+		"category": "POLKA DOT",
+		"height": {
+			"feet": 8,
+			"inches": 2
+		},
+		"weight": 641.5,
+		"text": [
+			[
+				"Its twin tusks are",
+				"made of ice that",
+				"never melts."
+			],
+			[
+				"Herds of them have",
+				"crossed frozen",
+				"seas."
+			]
+		]
+	},
+	"cry": {
+		"silent": true
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			24,
+			26,
+			8
+		],
+		[
+			17,
+			18,
+			4
+		]
+	],
+	"source": {
+		"evolutions": "Piloswine levels up knowing AncientPower; level 40 proposed in its place",
+		"learnset": "Gen 4; Odor Sleuth as Foresight; Mud Sport, Mud Bomb, Hail, Ice Fang and Double Hit dropped"
+	}
+}

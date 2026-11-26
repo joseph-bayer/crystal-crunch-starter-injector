@@ -1,0 +1,144 @@
+{
+	"name": "RALTS",
+	"base": {
+		"hp": 28,
+		"attack": 25,
+		"defense": 25,
+		"speed": 40,
+		"sp_attack": 45,
+		"sp_defense": 35
+	},
+	"types": [
+		"PSYCHIC_TYPE"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_SLOW",
+	"egg_groups": [
+		"EGG_INDETERMINATE",
+		"EGG_HUMANSHAPE"
+	],
+	"tmhm": [
+		"HEADBUTT",
+		"CURSE",
+		"TOXIC",
+		"ZAP_CANNON",
+		"PSYCH_UP",
+		"HIDDEN_POWER",
+		"SUNNY_DAY",
+		"SNORE",
+		"PROTECT",
+		"RAIN_DANCE",
+		"ENDURE",
+		"FRUSTRATION",
+		"THUNDER",
+		"RETURN",
+		"PSYCHIC_M",
+		"SHADOW_BALL",
+		"MUD_SLAP",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"DEFENSE_CURL",
+		"DREAM_EATER",
+		"REST",
+		"ATTRACT",
+		"THIEF",
+		"NIGHTMARE",
+		"FLASH",
+		"THUNDERBOLT"
+	],
+	"learnset": [
+		[
+			1,
+			"GROWL"
+		],
+		[
+			6,
+			"CONFUSION"
+		],
+		[
+			11,
+			"DOUBLE_TEAM"
+		],
+		[
+			16,
+			"TELEPORT"
+		],
+		[
+			26,
+			"PSYCHIC_M"
+		],
+		[
+			36,
+			"FUTURE_SIGHT"
+		],
+		[
+			41,
+			"HYPNOSIS"
+		],
+		[
+			46,
+			"DREAM_EATER"
+		]
+	],
+	"egg_moves": [
+		"DISABLE",
+		"MEAN_LOOK",
+		"DESTINY_BOND"
+	],
+	"evolutions": [
+		{
+			"method": "EVOLVE_LEVEL",
+			"level": 20,
+			"into": "kirlia"
+		}
+	],
+	"dex": {
+		"category": "FEELING",
+		"height": {
+			"feet": 1,
+			"inches": 4
+		},
+		"weight": 14.6,
+		"text": [
+			[
+				"The horns on its",
+				"head sense the",
+				"moods of people."
+			],
+			[
+				"It hides when it",
+				"feels hostility",
+				"nearby."
+			]
+		]
+	},
+	"cry": {
+		"base": "CRY_NATU",
+		"pitch": 160,
+		"length": 192
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			31,
+			24,
+			28
+		],
+		[
+			22,
+			10,
+			18
+		]
+	],
+	"source": {
+		"types": [
+			"PSYCHIC",
+			"FAIRY"
+		],
+		"note": "Fairy dropped: Gen 2 has no Fairy type",
+		"learnset": "Gen 3; Calm Mind (21) and Imprison (31) dropped",
+		"egg_moves": "Gen 3; Will-O-Wisp and Memento dropped"
+	}
+}

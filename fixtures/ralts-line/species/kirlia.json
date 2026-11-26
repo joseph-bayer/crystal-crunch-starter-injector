@@ -1,0 +1,154 @@
+{
+	"name": "KIRLIA",
+	"base": {
+		"hp": 38,
+		"attack": 35,
+		"defense": 35,
+		"speed": 50,
+		"sp_attack": 65,
+		"sp_defense": 55
+	},
+	"types": [
+		"PSYCHIC_TYPE"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_SLOW",
+	"egg_groups": [
+		"EGG_INDETERMINATE",
+		"EGG_HUMANSHAPE"
+	],
+	"tmhm": [
+		"HEADBUTT",
+		"CURSE",
+		"TOXIC",
+		"ZAP_CANNON",
+		"PSYCH_UP",
+		"HIDDEN_POWER",
+		"SUNNY_DAY",
+		"SNORE",
+		"PROTECT",
+		"RAIN_DANCE",
+		"ENDURE",
+		"FRUSTRATION",
+		"THUNDER",
+		"RETURN",
+		"PSYCHIC_M",
+		"SHADOW_BALL",
+		"MUD_SLAP",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"DEFENSE_CURL",
+		"DREAM_EATER",
+		"REST",
+		"ATTRACT",
+		"THIEF",
+		"NIGHTMARE",
+		"FLASH",
+		"THUNDERBOLT"
+	],
+	"learnset": [
+		[
+			1,
+			"GROWL"
+		],
+		[
+			1,
+			"CONFUSION"
+		],
+		[
+			1,
+			"DOUBLE_TEAM"
+		],
+		[
+			1,
+			"TELEPORT"
+		],
+		[
+			6,
+			"CONFUSION"
+		],
+		[
+			11,
+			"DOUBLE_TEAM"
+		],
+		[
+			16,
+			"TELEPORT"
+		],
+		[
+			26,
+			"PSYCHIC_M"
+		],
+		[
+			40,
+			"FUTURE_SIGHT"
+		],
+		[
+			47,
+			"HYPNOSIS"
+		],
+		[
+			54,
+			"DREAM_EATER"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [
+		{
+			"method": "EVOLVE_LEVEL",
+			"level": 30,
+			"into": "gardevoir"
+		},
+		{
+			"method": "EVOLVE_ITEM_GENDER",
+			"item": "SUN_STONE",
+			"gender": "male",
+			"into": "gallade"
+		}
+	],
+	"dex": {
+		"category": "EMOTION",
+		"height": {
+			"feet": 2,
+			"inches": 7
+		},
+		"weight": 44.5,
+		"text": [
+			[
+				"It dances when its",
+				"trainer is happy,",
+				"bending the air."
+			],
+			[
+				"Its dance can make",
+				"the ground ripple."
+			]
+		]
+	},
+	"cry": {
+		"silent": true
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			31,
+			24,
+			28
+		],
+		[
+			22,
+			10,
+			18
+		]
+	],
+	"source": {
+		"types": [
+			"PSYCHIC",
+			"FAIRY"
+		],
+		"note": "Fairy dropped: Gen 2 has no Fairy type",
+		"evolutions": "Gallade: male with a Dawn Stone; Sun Stone proposed in its place"
+	}
+}

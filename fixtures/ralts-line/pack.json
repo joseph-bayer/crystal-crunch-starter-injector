@@ -1,0 +1,38 @@
+{
+	"format": 1,
+	"kind": "new-line",
+	"name": "Ralts line (test fixture)",
+	"author": "Crystal Crunch",
+	"credits": [
+		{
+			"what": "data, entered by hand",
+			"who": "Crystal Crunch"
+		}
+	],
+	"species": [
+		"ralts",
+		"kirlia",
+		"gardevoir",
+		"gallade"
+	],
+	"starter": {
+		"species": "ralts",
+		"shine": "shiny",
+		"nickname": "Feeler",
+		"gender": "female",
+		"dvs": {
+			"attack": 6,
+			"defense": 10,
+			"speed": 12,
+			"special": 14
+		},
+		"item": "BERRY",
+		"moves": [
+			"GROWL",
+			"CONFUSION",
+			"DISABLE"
+		],
+		"ball": "LOVE_BALL"
+	},
+	"rival": "TOTODILE"
+}

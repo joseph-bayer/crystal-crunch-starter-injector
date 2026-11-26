@@ -1,0 +1,27 @@
+{
+	"format": 1,
+	"kind": "extension",
+	"name": "Mamoswine (test fixture)",
+	"author": "Crystal Crunch",
+	"extends": {
+		"species": "PILOSWINE",
+		"adds": "evolutions",
+		"evolutions": [
+			{
+				"method": "EVOLVE_LEVEL",
+				"level": 40,
+				"into": "mamoswine"
+			}
+		]
+	},
+	"species": [
+		"mamoswine"
+	],
+	"starter": {
+		"species": "SWINUB",
+		"shine": "normal",
+		"gender": "male",
+		"item": "BERRY"
+	},
+	"rival": "CYNDAQUIL"
+}

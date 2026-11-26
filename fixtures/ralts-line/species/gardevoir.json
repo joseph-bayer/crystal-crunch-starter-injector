@@ -1,0 +1,151 @@
+{
+	"name": "GARDEVOIR",
+	"base": {
+		"hp": 68,
+		"attack": 65,
+		"defense": 65,
+		"speed": 80,
+		"sp_attack": 125,
+		"sp_defense": 115
+	},
+	"types": [
+		"PSYCHIC_TYPE"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_SLOW",
+	"egg_groups": [
+		"EGG_INDETERMINATE",
+		"EGG_HUMANSHAPE"
+	],
+	"tmhm": [
+		"HEADBUTT",
+		"CURSE",
+		"TOXIC",
+		"ZAP_CANNON",
+		"PSYCH_UP",
+		"HIDDEN_POWER",
+		"SUNNY_DAY",
+		"SNORE",
+		"PROTECT",
+		"RAIN_DANCE",
+		"ENDURE",
+		"FRUSTRATION",
+		"THUNDER",
+		"RETURN",
+		"PSYCHIC_M",
+		"SHADOW_BALL",
+		"MUD_SLAP",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"DEFENSE_CURL",
+		"DREAM_EATER",
+		"REST",
+		"ATTRACT",
+		"THIEF",
+		"NIGHTMARE",
+		"FLASH",
+		"THUNDERBOLT",
+		"HYPER_BEAM",
+		"ICY_WIND",
+		"SOLARBEAM",
+		"ICE_BEAM",
+		"FIRE_PUNCH",
+		"ICE_PUNCH",
+		"THUNDERPUNCH"
+	],
+	"learnset": [
+		[
+			1,
+			"GROWL"
+		],
+		[
+			1,
+			"CONFUSION"
+		],
+		[
+			1,
+			"DOUBLE_TEAM"
+		],
+		[
+			1,
+			"TELEPORT"
+		],
+		[
+			6,
+			"CONFUSION"
+		],
+		[
+			11,
+			"DOUBLE_TEAM"
+		],
+		[
+			16,
+			"TELEPORT"
+		],
+		[
+			26,
+			"PSYCHIC_M"
+		],
+		[
+			42,
+			"FUTURE_SIGHT"
+		],
+		[
+			51,
+			"HYPNOSIS"
+		],
+		[
+			60,
+			"DREAM_EATER"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [],
+	"dex": {
+		"category": "EMBRACE",
+		"height": {
+			"feet": 5,
+			"inches": 3
+		},
+		"weight": 106.7,
+		"text": [
+			[
+				"It will guard its",
+				"trainer with its",
+				"whole strength."
+			],
+			[
+				"It can bend space",
+				"to make a small",
+				"black hole."
+			]
+		]
+	},
+	"cry": {
+		"base": "CRY_NATU",
+		"pitch": 0,
+		"length": 320
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			30,
+			30,
+			31
+		],
+		[
+			8,
+			12,
+			26
+		]
+	],
+	"source": {
+		"types": [
+			"PSYCHIC",
+			"FAIRY"
+		],
+		"note": "Fairy dropped: Gen 2 has no Fairy type"
+	}
+}

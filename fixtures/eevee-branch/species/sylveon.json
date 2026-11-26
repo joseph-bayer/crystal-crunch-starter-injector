@@ -1,0 +1,96 @@
+{
+	"name": "SYLVEON",
+	"base": {
+		"hp": 95,
+		"attack": 65,
+		"defense": 65,
+		"speed": 60,
+		"sp_attack": 110,
+		"sp_defense": 130
+	},
+	"types": [
+		"NORMAL"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_MEDIUM_FAST",
+	"egg_groups": [
+		"EGG_GROUND",
+		"EGG_GROUND"
+	],
+	"tmhm": [
+		"CURSE",
+		"TOXIC",
+		"HIDDEN_POWER",
+		"SNORE",
+		"PROTECT",
+		"ENDURE",
+		"FRUSTRATION",
+		"RETURN",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"REST",
+		"ATTRACT"
+	],
+	"learnset": [
+		[
+			1,
+			"TACKLE"
+		],
+		[
+			1,
+			"TAIL_WHIP"
+		],
+		[
+			8,
+			"SAND_ATTACK"
+		],
+		[
+			16,
+			"QUICK_ATTACK"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [],
+	"dex": {
+		"category": "RIBBON",
+		"height": {
+			"feet": 8,
+			"inches": 2
+		},
+		"weight": 641.5,
+		"text": [
+			[
+				"Its twin tusks are",
+				"made of ice that",
+				"never melts."
+			],
+			[
+				"Herds of them have",
+				"crossed frozen",
+				"seas."
+			]
+		]
+	},
+	"cry": {
+		"silent": true
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			24,
+			26,
+			8
+		],
+		[
+			17,
+			18,
+			4
+		]
+	],
+	"source": {
+		"evolutions": "Piloswine levels up knowing AncientPower; level 40 proposed in its place",
+		"learnset": "Gen 4; Odor Sleuth as Foresight; Mud Sport, Mud Bomb, Hail, Ice Fang and Double Hit dropped"
+	}
+}

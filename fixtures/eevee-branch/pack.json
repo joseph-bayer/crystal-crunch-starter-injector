@@ -1,0 +1,25 @@
+{
+	"format": 1,
+	"kind": "extension",
+	"name": "Sylveon (test fixture)",
+	"author": "Crystal Crunch",
+	"extends": {
+		"species": "EEVEE",
+		"adds": "evolutions",
+		"evolutions": [
+			{
+				"method": "EVOLVE_LEVEL",
+				"level": 6,
+				"into": "sylveon"
+			}
+		]
+	},
+	"species": [
+		"sylveon"
+	],
+	"starter": {
+		"species": "EEVEE",
+		"shine": "normal"
+	},
+	"rival": "CHIKORITA"
+}

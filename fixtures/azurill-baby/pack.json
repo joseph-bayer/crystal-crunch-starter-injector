@@ -1,0 +1,18 @@
+{
+	"format": 1,
+	"kind": "extension",
+	"name": "Azurill (test fixture)",
+	"author": "Crystal Crunch",
+	"extends": {
+		"species": "MARILL",
+		"adds": "first-stage"
+	},
+	"species": [
+		"azurill"
+	],
+	"starter": {
+		"species": "azurill",
+		"shine": "normal"
+	},
+	"rival": "TOTODILE"
+}

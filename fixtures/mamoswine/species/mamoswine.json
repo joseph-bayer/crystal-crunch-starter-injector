@@ -1,0 +1,140 @@
+{
+	"name": "MAMOSWINE",
+	"base": {
+		"hp": 110,
+		"attack": 130,
+		"defense": 80,
+		"speed": 80,
+		"sp_attack": 70,
+		"sp_defense": 60
+	},
+	"types": [
+		"ICE",
+		"GROUND"
+	],
+	"gender": "GENDER_F50",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_SLOW",
+	"egg_groups": [
+		"EGG_GROUND",
+		"EGG_GROUND"
+	],
+	"tmhm": [
+		"HEADBUTT",
+		"CURSE",
+		"ROAR",
+		"TOXIC",
+		"ROCK_SMASH",
+		"HIDDEN_POWER",
+		"SNORE",
+		"BLIZZARD",
+		"HYPER_BEAM",
+		"ICY_WIND",
+		"PROTECT",
+		"RAIN_DANCE",
+		"ENDURE",
+		"FRUSTRATION",
+		"EARTHQUAKE",
+		"RETURN",
+		"MUD_SLAP",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"DEFENSE_CURL",
+		"DETECT",
+		"REST",
+		"ATTRACT",
+		"STRENGTH",
+		"ICE_BEAM",
+		"DIG",
+		"SANDSTORM"
+	],
+	"learnset": [
+		[
+			1,
+			"ANCIENTPOWER"
+		],
+		[
+			1,
+			"PECK"
+		],
+		[
+			1,
+			"FORESIGHT"
+		],
+		[
+			1,
+			"POWDER_SNOW"
+		],
+		[
+			13,
+			"MUD_SLAP"
+		],
+		[
+			16,
+			"ENDURE"
+		],
+		[
+			32,
+			"TAKE_DOWN"
+		],
+		[
+			40,
+			"MIST"
+		],
+		[
+			48,
+			"THRASH"
+		],
+		[
+			56,
+			"EARTHQUAKE"
+		],
+		[
+			65,
+			"BLIZZARD"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [],
+	"dex": {
+		"category": "TWIN TUSK",
+		"height": {
+			"feet": 8,
+			"inches": 2
+		},
+		"weight": 641.5,
+		"text": [
+			[
+				"Its twin tusks are",
+				"made of ice that",
+				"never melts."
+			],
+			[
+				"Herds of them have",
+				"crossed frozen",
+				"seas."
+			]
+		]
+	},
+	"cry": {
+		"custom": true
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			24,
+			26,
+			8
+		],
+		[
+			17,
+			18,
+			4
+		]
+	],
+	"source": {
+		"evolutions": "Piloswine levels up knowing AncientPower; level 40 proposed in its place",
+		"learnset": "Gen 4; Odor Sleuth as Foresight; Mud Sport, Mud Bomb, Hail, Ice Fang and Double Hit dropped"
+	}
+}

@@ -1,0 +1,146 @@
+{
+	"name": "GALLADE",
+	"base": {
+		"hp": 68,
+		"attack": 125,
+		"defense": 65,
+		"speed": 80,
+		"sp_attack": 65,
+		"sp_defense": 115
+	},
+	"types": [
+		"PSYCHIC_TYPE",
+		"FIGHTING"
+	],
+	"gender": "GENDER_F0",
+	"hatch_cycles": 20,
+	"growth": "GROWTH_SLOW",
+	"egg_groups": [
+		"EGG_INDETERMINATE",
+		"EGG_HUMANSHAPE"
+	],
+	"tmhm": [
+		"HEADBUTT",
+		"CURSE",
+		"TOXIC",
+		"ZAP_CANNON",
+		"PSYCH_UP",
+		"HIDDEN_POWER",
+		"SUNNY_DAY",
+		"SNORE",
+		"PROTECT",
+		"RAIN_DANCE",
+		"ENDURE",
+		"FRUSTRATION",
+		"THUNDER",
+		"RETURN",
+		"PSYCHIC_M",
+		"SHADOW_BALL",
+		"MUD_SLAP",
+		"DOUBLE_TEAM",
+		"SWAGGER",
+		"SLEEP_TALK",
+		"DEFENSE_CURL",
+		"DREAM_EATER",
+		"REST",
+		"ATTRACT",
+		"THIEF",
+		"NIGHTMARE",
+		"FLASH",
+		"THUNDERBOLT",
+		"DYNAMICPUNCH",
+		"ROCK_SMASH",
+		"FIRE_PUNCH",
+		"ICE_PUNCH",
+		"THUNDERPUNCH",
+		"FURY_CUTTER",
+		"CUT",
+		"STRENGTH",
+		"HYPER_BEAM"
+	],
+	"learnset": [
+		[
+			1,
+			"LEER"
+		],
+		[
+			1,
+			"CONFUSION"
+		],
+		[
+			1,
+			"DOUBLE_TEAM"
+		],
+		[
+			1,
+			"TELEPORT"
+		],
+		[
+			17,
+			"FURY_CUTTER"
+		],
+		[
+			22,
+			"SLASH"
+		],
+		[
+			25,
+			"SWORDS_DANCE"
+		],
+		[
+			45,
+			"FALSE_SWIPE"
+		],
+		[
+			50,
+			"PROTECT"
+		],
+		[
+			53,
+			"CROSS_CHOP"
+		]
+	],
+	"egg_moves": [],
+	"evolutions": [],
+	"dex": {
+		"category": "BLADE",
+		"height": {
+			"feet": 5,
+			"inches": 3
+		},
+		"weight": 114.6,
+		"text": [
+			[
+				"Its elbows stretch",
+				"into long blades",
+				"to fight with."
+			],
+			[
+				"It is a skilled",
+				"fencer who fights",
+				"to protect others."
+			]
+		]
+	},
+	"cry": {
+		"base": "CRY_NATU",
+		"pitch": -32,
+		"length": 320
+	},
+	"icon_palette_order": [],
+	"shiny": [
+		[
+			28,
+			31,
+			26
+		],
+		[
+			6,
+			18,
+			10
+		]
+	],
+	"source": {
+		"learnset": "Gen 4; Leaf Blade, Night Slash, Psycho Cut, Helping Hand and Feint dropped; Close Combat as Cross Chop"
+	}
+}
