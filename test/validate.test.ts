@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { paths, readZip, writeZip, type PackFiles } from "../src/core/pack.ts";
 import { decodePng } from "../src/core/png.ts";
+import { defaultArtPath } from "../src/core/game.ts";
 import { validatePack } from "../src/core/validate.ts";
 import { BLACK, DARK, fixture, game, gameWith, LIGHT, pic, ROOT, setJson, setText, show, withArt, WHITE, draw, type Rgb } from "./helpers.ts";
 
@@ -480,7 +481,7 @@ describe("the room each slot has in the ROM", () => {
 
 describe("the page's defaults", () => {
 	test("the default footprint is blank, and a footprint the game takes", () => {
-		const footprint = readFileSync(join(ROOT, "data/2.0", game.data.defaultArt.footprint));
+		const footprint = readFileSync(join(ROOT, "data", defaultArtPath(game.data, "2.0", "footprint")));
 		const image = decodePng(new Uint8Array(footprint));
 		assert.deepEqual([image.width, image.height], [16, 16]);
 		assert.ok(image.rgba.every((v) => v === 255), "all white");

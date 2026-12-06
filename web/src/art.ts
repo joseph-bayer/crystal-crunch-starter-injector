@@ -3,7 +3,7 @@
 // paints them.
 
 import type { Rgb } from "../../src/core/art.ts";
-import type { ColorPair, Game, GameSpecies } from "../../src/core/game.ts";
+import { artPath, defaultArtPath, type ColorPair, type Game, type GameSpecies } from "../../src/core/game.ts";
 import type { Shine, Species } from "../../src/core/pack.ts";
 import { decodePng, type Image } from "../../src/core/png.ts";
 import { crop, iconPalette, paintIcon, picColors, recolor } from "../../src/core/preview.ts";
@@ -25,7 +25,7 @@ export function loadPng(url: string): Promise<Image | undefined> {
 // A default picture's bytes, as a pack file holds them (the footprint a new species starts with).
 const defaults = new Map<string, Promise<Uint8Array | undefined>>();
 export function defaultArt(game: Game, release: string, which: keyof Game["data"]["defaultArt"]): Promise<Uint8Array | undefined> {
-	const url = `data/${release}/${game.data.defaultArt[which]}`;
+	const url = `data/${defaultArtPath(game.data, release, which)}`;
 	let p = defaults.get(url);
 	if (!p) {
 		p = fetch(url).then(async (r) => (r.ok ? new Uint8Array(await r.arrayBuffer()) : undefined)).catch(() => undefined);
@@ -65,13 +65,13 @@ function shineColors(pair: ColorPair | null | undefined): Rgb[] | undefined {
 // One of the game's species, in a form and a shine.
 export async function gameLook(release: string, s: GameSpecies, form: string | undefined, shine: Shine): Promise<Look> {
 	const formArt = form ? s.formArt?.[form] : undefined;
-	const url = (folder: string, file: string) => `data/${release}/art/${folder}/${file}`;
 	const pick = (file: "front" | "back" | "icon") => {
-		const folder = formArt?.[file] ? formArt.folder : s.art[file] ? s.art.folder : undefined;
+		const own = formArt?.[file] ? formArt : s.art[file] ? s.art : undefined;
 		// Unown has no art of its own, only its letters'
-		const fallback = !folder && s.formArt ? Object.values(s.formArt).find((a) => a[file])?.folder : undefined;
-		const f = folder ?? fallback;
-		return f ? loadPng(url(f, file + ".png")) : Promise.resolve(undefined);
+		const fallback = !own && s.formArt ? Object.values(s.formArt).find((a) => a[file]) : undefined;
+		const art = own ?? fallback;
+		const path = art && artPath(release, art, file);
+		return path ? loadPng(`data/${path}`) : Promise.resolve(undefined);
 	};
 	const [front, back, icon] = await Promise.all([pick("front"), pick("back"), pick("icon")]);
 	const still = front && firstFrame(front);

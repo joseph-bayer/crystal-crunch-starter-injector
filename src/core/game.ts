@@ -1,6 +1,8 @@
 // A release's game data, as crystal-crunch's utils/export_injector_data.py writes it (game.json).
 
-export const GAME_FORMAT = 1;
+export const GAME_FORMAT = 2;
+// Format 1 kept each release's art whole; format 2 stores only what changed (see GameArt).
+const READABLE_FORMATS = [1, GAME_FORMAT];
 
 export interface Constant {
 	id: string;
@@ -33,12 +35,13 @@ export interface GameForm extends Constant {
 export type ColorPair = [number, number, number][];
 
 // Where the page finds a species' (or form's) art, under data/<release>/art/<folder>/, and the
-// colors that differ from its PNGs'.
+// colors that differ from its PNGs'. Each file names the release whose folder holds it, since a
+// release only stores the art that changed; `true` (format 1) means this release's own folder.
 export interface GameArt {
 	folder: string;
-	front?: boolean;
-	back?: boolean;
-	icon?: boolean;
+	front?: boolean | string;
+	back?: boolean | string;
+	icon?: boolean | string;
 	normal?: ColorPair;
 	shiny?: ColorPair | null;
 	altShiny?: ColorPair | null;
@@ -105,8 +108,21 @@ export interface GameData {
 	species: GameSpecies[];
 	// The ROM's slots for new species, in order.
 	newSpecies: Constant[];
-	// Art a new custom species starts with, by its path beside the data
+	// Art a new custom species starts with: its path under data/ (format 1: under data/<release>/)
 	defaultArt: { footprint: string };
+}
+
+// A species' or form's art file, as a path under data/, or undefined if it has none.
+export function artPath(release: string, art: GameArt, file: "front" | "back" | "icon"): string | undefined {
+	const owner = art[file];
+	if (!owner) return undefined;
+	return `${owner === true ? release : owner}/art/${art.folder}/${file}.png`;
+}
+
+// A default picture's path under data/.
+export function defaultArtPath(data: GameData, release: string, which: keyof GameData["defaultArt"]): string {
+	const path = data.defaultArt[which];
+	return data.format === 1 ? `${release}/${path}` : path;
 }
 
 // A pack's evolution methods that the ROM writes as others.
@@ -138,8 +154,8 @@ export class Game {
 	readonly commonTeachables: string[];
 
 	constructor(data: GameData) {
-		if (data.format !== GAME_FORMAT) {
-			throw new Error(`game data format ${data.format}; this injector reads format ${GAME_FORMAT}`);
+		if (!READABLE_FORMATS.includes(data.format)) {
+			throw new Error(`game data format ${data.format}; this injector reads formats ${READABLE_FORMATS.join(" and ")}`);
 		}
 		this.data = data;
 		const ids = (list: Constant[]) => new Set(list.map((c) => c.id));

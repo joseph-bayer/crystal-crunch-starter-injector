@@ -86,7 +86,10 @@ written outside the bytes the map allows; then the ROM's global checksum is fixe
 - `inject.json`: the injection map of that release's ROM: its SHA1, where every table's rows and
   every slot's room are, and which bytes an injection may change (crystal-crunch's
   `utils/injection_map.py`, which `make release` also runs).
-- `art/`: the game's own pics and icons, for the page's previews.
+- `art/`: the game's own pics and icons, for the page's previews. Only the files that are new
+  or changed since the previous release are stored; for each file, `game.json` names the release
+  whose `art/` holds it. So an older release's folder must stay, even once the page no longer
+  loads it.
 
 ## Commands
 
@@ -99,7 +102,7 @@ npm run typecheck
 npm run dev                                # the page, served from the source while you work on it
 npm run build                              # the page, built into web/dist/ with the release data
 npm start                                  # serves the built page (web/dist/) locally, as GitHub Pages will
-node src/cli/main.ts validate <pack folder or .zip> [--release 2.0]
+node src/cli/main.ts validate <pack folder or .zip> [--release 2.1.1]
 node src/cli/main.ts preview  <pack folder or .zip> [-o sheet.html]
 node src/cli/main.ts zip      <pack folder> [-o pack.zip]
 node src/cli/main.ts inject   <pack folder or .zip> --rom <patched .gbc> [-o out.gbc] [--map inject.json]
