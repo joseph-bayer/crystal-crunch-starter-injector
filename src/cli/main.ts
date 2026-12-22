@@ -1,9 +1,9 @@
 // The injector's command line, for the tests and for anyone working on packs outside the page.
 //
-//   node src/cli/main.ts validate <pack folder or .zip> [--release 2.1.1]
-//   node src/cli/main.ts preview  <pack folder or .zip> [--release 2.1.1] [-o sheet.html]
+//   node src/cli/main.ts validate <pack folder or .zip> [--release 2.2]
+//   node src/cli/main.ts preview  <pack folder or .zip> [--release 2.2] [-o sheet.html]
 //   node src/cli/main.ts zip      <pack folder> [-o pack.zip]
-//   node src/cli/main.ts inject   <pack folder or .zip> --rom <patched .gbc> [--release 2.1.1] [--map inject.json] [-o out.gbc]
+//   node src/cli/main.ts inject   <pack folder or .zip> --rom <patched .gbc> [--release 2.2] [--map inject.json] [-o out.gbc]
 
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, join, relative, resolve, sep } from "node:path";
@@ -16,7 +16,7 @@ import { previewSheet } from "../core/preview.ts";
 import { validatePack, type Problem } from "../core/validate.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
-const DEFAULT_RELEASE = "2.1.1";
+const DEFAULT_RELEASE = "2.2";
 
 export function loadGame(release = DEFAULT_RELEASE): Game {
 	const file = join(ROOT, "data", release, "game.json");
@@ -54,7 +54,7 @@ async function main(argv: string[]): Promise<number> {
 		return i >= 0 ? rest[i + 1] : undefined;
 	};
 	if (!command || !target || !["validate", "preview", "zip", "inject"].includes(command)) {
-		console.error("usage: main.ts validate|preview|zip|inject <pack folder or .zip> [--release 2.1.1] [-o out] [--rom in.gbc] [--map inject.json]");
+		console.error("usage: main.ts validate|preview|zip|inject <pack folder or .zip> [--release 2.2] [-o out] [--rom in.gbc] [--map inject.json]");
 		return 2;
 	}
 	const files = readPack(target);

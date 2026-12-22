@@ -102,7 +102,7 @@ npm run typecheck
 npm run dev                                # the page, served from the source while you work on it
 npm run build                              # the page, built into web/dist/ with the release data
 npm start                                  # serves the built page (web/dist/) locally, as GitHub Pages will
-node src/cli/main.ts validate <pack folder or .zip> [--release 2.1.1]
+node src/cli/main.ts validate <pack folder or .zip> [--release 2.2]
 node src/cli/main.ts preview  <pack folder or .zip> [-o sheet.html]
 node src/cli/main.ts zip      <pack folder> [-o pack.zip]
 node src/cli/main.ts inject   <pack folder or .zip> --rom <patched .gbc> [-o out.gbc] [--map inject.json]

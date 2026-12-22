@@ -23,7 +23,7 @@ import { EvolutionsEditor, SpeciesEditor } from "./SpeciesEditor";
 import { StarterPanel } from "./StarterPanel";
 import { Toasts, useToasts } from "./toasts";
 
-const RELEASE = "2.1.1";
+const RELEASE = "2.2";
 const PATCH_URL = "https://github.com/joseph-bayer/crystal-crunch/releases";
 
 const KINDS: { value: PackKind; label: string; hint: string }[] = [
